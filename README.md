@@ -9,7 +9,17 @@ Desktop apps for Debian and Ubuntu (amd64):
 | `geepresent` | Presentation editor that opens and saves `.pptx` |
 | `geewrite` | Word processor that opens and saves `.docx` |
 
-## Install
+## Install from the Snap Store
+
+Works out of the box on Ubuntu and on any distro with snap:
+
+```sh
+sudo snap install geesuite geemail geepresent geewrite
+```
+
+Pages: [geesuite](https://snapcraft.io/geesuite) · [geemail](https://snapcraft.io/geemail) · [geepresent](https://snapcraft.io/geepresent) · [geewrite](https://snapcraft.io/geewrite)
+
+## Install with apt
 
 ```sh
 curl -fsSL https://github.com/Mwixy/gee-apps/releases/download/apt/install.sh | sudo sh -s -- https://github.com/Mwixy/gee-apps/releases/download/apt
